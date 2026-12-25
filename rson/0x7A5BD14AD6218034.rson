@@ -111,6 +111,7 @@
 		mp/sh_skydive_trails.gnut
 		sh_weapons.gnut
 		sh_death_hints.gnut
+		sh_effect_enums.gnut
 		sh_weapon_cosmetics.nut
 		sh_ability_cosmetics.nut
 		private_matches.nut
@@ -123,6 +124,7 @@
 		sh_pip_scene_templates.gnut
 		sh_reward_set_tracker.gnut
 		sh_player_pass.gnut
+		event_pass.nut
 		sh_retropack.gnut
 		sh_custom_match.nut
 		sh_inbox.gnut
@@ -221,6 +223,7 @@
 		mp/sh_artifacts.nut
 		mp/sh_universal_melees.nut
 		mp/sh_cosmetic_set.nut
+		mp/sh_animated_background.nut
 		sh_ranked.gnut
 		sh_ranked_scoring.nut
 		sh_ranked_dev.nut
@@ -270,6 +273,7 @@
 		client/cl_endorsement_announcement_queue.nut
 		client/cl_minimap_announcement_queue.nut
 		client/cl_ingamemessage.gnut
+		client/cl_hud_buff_queue.nut
 	]
 	When: true
 	Scripts:
@@ -332,8 +336,6 @@
 		sh_breachable_glass.nut
 		pilot/_pilot_passive_grenadier.gnut
 		sh_npc_summon.nut
-		gamemodes/sh_clockup_cyberform.gnut
-		gamemodes/sh_clockup_med_cache.gnut
 		weapons/weapon_cubemap.nut
 		weapons/_grenade.nut
 		weapons/_vortex.nut
@@ -372,14 +374,10 @@
 		weapons/mp_weapon_titan_sword_super.nut
 		weapons/mp_weapon_power_sword.nut
 		weapons/mp_weapon_melee_bat.nut
-		weapons/mp_ability_clockup_disrupting_hack.nut
-		weapons/mp_ability_clockup_disrupting_hack_offhand.nut
-		weapons/mp_ability_clockup_enhanced_reflex.nut
 		weapons/mp_weapon_utility_block.nut
 		weapons/mp_weapon_utility_bomb_tag.nut
 		weapons/mp_weapon_utility_ring_fx.nut
 		weapons/mp_weapon_autopistol_fusion.nut
-		weapons/mp_weapon_auto_hemlok.nut
 		weapons/mp_weapon_bow.nut
 		weapons/mp_weapon_grenade_emp.nut
 		weapons/mp_weapon_throwingknife.nut
@@ -448,6 +446,15 @@
 		weapons/melee_agnostic_breachbeamwhip.nut
 		weapons/mp_weapon_agnostic_clockwild_primary.nut
 		weapons/melee_agnostic_clockwild.nut
+		weapons/mp_weapon_norseup_common.gnut
+		weapons/mp_weapon_agnostic_norseup_primary.nut
+		weapons/melee_agnostic_norseup.nut
+		weapons/mp_weapon_agnostic_norseupapex_primary.nut
+		weapons/melee_agnostic_norseupapex.nut
+		weapons/melee_fighters_gear.nut
+		weapons/mp_weapon_melee_fighters_gear.nut
+		weapons/mp_weapon_agnostic_hopscotch_primary.nut
+		weapons/melee_agnostic_hopscotch.nut
 		weapons/mp_weapon_caustic_hammer_primary.nut
 		weapons/melee_caustic_hammer.nut
 		weapons/mp_weapon_gibraltar_club_primary.nut
@@ -462,8 +469,6 @@
 		weapons/melee_octane_knife.nut
 		weapons/mp_weapon_mirage_statue_primary.nut
 		weapons/melee_mirage_statue.nut
-		weapons/mp_weapon_shadow_squad_hands_primary.nut
-		weapons/melee_shadowsquad_hands.nut
 		mp/levels/sh_pathfinder_tt_common.nut
 		weapons/mp_weapon_melee_boxing_ring.nut
 		weapons/melee_boxing_ring.nut
@@ -473,6 +478,7 @@
 		weapons/mp_weapon_zipline.nut
 		weapons/mp_weapon_alternator_smg.nut
 		weapons/mp_weapon_volt_smg.nut
+		weapons/mp_weapon_volt_mythic_v26.nut
 		weapons/sh_deployable.gnut
 		weapons/sh_phase_shift.gnut
 		weapons/sh_smart_ammo.gnut
@@ -482,6 +488,8 @@
 		weapons/sh_silence.gnut
 		weapons/mp_weapon_vinson_mythic_s26.nut
 		weapons/mp_weapon_melee_grapple.nut
+		gamemodes/sh_snapback_destructible_vehicle.gnut
+		weapons/mp_weapon_esaw_hopscotch.nut
 	]
 	When: true
 	Scripts:
@@ -519,6 +527,7 @@
 		mp/sh_upgrade_selection_menu.nut
 		mp/sh_squad_requeue.nut
 		weapons/mp_ability_caustic_research.nut
+		ui/sh_weapon_stat_utility.nut
 	]
 	When: true
 	Scripts:
@@ -537,13 +546,12 @@
 		weapons/mp_ability_consumable_healthlarge.nut
 		weapons/mp_ability_consumable_healthsmall.nut
 		weapons/mp_ability_consumable_ultimatebattery.nut
-		weapons/mp_ability_consumable_clockup_syringe.nut
-		sh_ability_shadow_zombie.nut
 		mp/sh_bleedout.gnut
 		mp/sh_respawn_beacon.gnut
 		sh_loot_creeps.gnut
 		weapons/sh_squad_heal.nut
 		weapons/mp_ability_redeploy_balloon.nut
+		weapons/mp_weapon_grenade_rev_shell.nut
 		mp/sh_cash_station.gnut
 		sh_evac_ship.nut
 		mp/sh_skydive_launchers.gnut
@@ -568,6 +576,7 @@
 		mp/sh_airdrop_mythic_s24.gnut
 		mp/sh_airdrop_unhinged.gnut
 		mp/sh_airdrop_pve.nut
+		mp/sh_dynamic_drops.gnut
 		sh_loot_vault_panel.nut
 		mp/sh_charge_pylons.gnut
 		worldsystems/sh_drones.nut
@@ -588,10 +597,7 @@
 		mp/sh_teleporter_maptoy.nut
 		gamemodes/sh_gamemode_campfire.nut
 		gamemodes/sh_gamemode_golden_horse.nut
-		gamemodes/sh_gamemode_explore.nut
 		gamemodes/sh_gamemode_airdropextra.nut
-		gamemodes/sh_gamemode_survival_heatwave.gnut
-		gamemodes/sh_gamemode_survival_hardcore.gnut
 		gamemodes/sh_gamemode_valentines_s15.nut
 		mp/sh_jump_pads.gnut
 		mp/sh_space_elevator.gnut
@@ -660,7 +666,10 @@
 		extra_shields.nut
 		sh_matchmaking_util.gnut
 		startFlow/start_flow.nut
+		rtk/menus/legend_locker/rtk_legend_locker_class_trays_models.gnut
 		sh_character_select.gnut
+		sh_legend_ban_voting.gnut
+		sh_faction_select.gnut
 		sh_social.gnut
 		sh_postgame_data.gnut
 		sh_menu_models.gnut
@@ -698,6 +707,7 @@
 		client/cl_radial_menu.gnut
 		client/cl_minimap.gnut
 		client/cl_fullmap.gnut
+		client/cl_fullmap_observer_autozoom.gnut
 		client/cl_squad_display.gnut
 		client/cl_death_screen.gnut
 		lobby/cl_lobby.gnut
@@ -792,6 +802,7 @@
 		ui/menu_comic_reader.nut
 		rtk/menus/player_stats/rtk_stats_hub_controller.nut
 		rtk/menus/end_match_flow/rtk_death_screen_squad_summary.nut
+		rtk/menus/ranked_match_info/rtk_ranked_match_info_controller.nut
 	]
 	When: true
 	Scripts:
@@ -819,6 +830,7 @@
 		weapons/mp_ability_care_package.nut
 		weapons/mp_ability_crypto_drone.nut
 		weapons/mp_ability_crypto_drone_emp.nut
+		weapons/mp_weapon_drone_zap.nut
 		weapons/mp_ability_revenant_death_totem.nut
 		weapons/mp_ability_silence.nut
 		weapons/mp_ability_emote_projector.nut
@@ -897,6 +909,8 @@
 		weapons/mp_weapon_ferro_wall.nut
 		weapons/mp_ability_spike_strip.nut
 		weapons/mp_ability_reinforce.nut
+		weapons/mp_ability_area_cloak.nut
+		weapons/mp_ability_overload.nut
 		weapons/mp_ability_shadow_form.nut
 		weapons/mp_ability_executioner.nut
 		weapons/mp_ability_revenant_shadow_pounce_free.nut
@@ -933,6 +947,7 @@
 		mp/sh_caustic_tt.nut
 		mp/sh_rampart_tt.nut
 		worldsystems/sh_hover_tanks.nut
+		worldsystems/crypto_intro_camera_tease.nut
 		sh_clientmusic.gnut
 		mp/sh_gas.gnut
 		mp/sh_shellshock.gnut
@@ -948,6 +963,32 @@
 		mp_pickup_xp_cache.nut
 		health_pickup_self_revive_kit.nut
 		weapons/mp_ability_beamstick_stave.nut
+		weapons/mp_ability_snapback_fighters_gear_shared.nut
+		weapons/mp_ability_snapback_fighters_gear_japan.nut
+		weapons/mp_ability_snapback_fighters_gear_china.nut
+		weapons/mp_ability_snapback_fighters_gear_india.nut
+		weapons/mp_ability_snapback_fighters_gear_japan_demon.nut
+		weapons/snbk_tacticals_shared.nut
+		weapons/mp_ability_snbk_wave_motion_fist.nut
+		weapons/mp_ability_snbk_tactical_japan_demon.nut
+		weapons/mp_ability_snbk_tactical_china.nut
+		weapons/mp_ability_snbk_teleport.nut
+		weapons/mp_ability_snbk_rising_fist.nut
+		weapons/mp_ability_snbk_energy_sphere.nut
+		weapons/mp_weapon_snbk_mortar_fireball.nut
+		weapons/mp_weapon_snbk_flash_finisher.nut
+		mp_pickup_snbk_fighter_gauge_token.nut
+		mp_pickup_snbk_fighter_select_token.nut
+		gamemodes/sh_objective_race_common.nut
+		gamemodes/sh_objective_race_damage.nut
+		gamemodes/sh_objective_race_bins.nut
+		gamemodes/sh_objective_race_evo.nut
+		gamemodes/sh_objective_race_knocks.nut
+		gamemodes/sh_objective_race_gunrun.nut
+		weapons/mp_ability_hopscotch_monster_mode.nut
+		weapons/mp_ability_hopscotch_monster_blast.nut
+		mp_pickup_hopscotch_monster_shard.nut
+		gamemodes/sh_hopscotch_monster_target_zone.nut
 	]
 	When: true
 	Scripts:
@@ -1020,14 +1061,13 @@
 	Scripts:
 	[
 		mp/sh_epilogue.nut
+		mp/sh_alliance_lite.gnut
 	]
 	When: true
 	Scripts:
 	[
 		mp/sh_alliance_proximity.gnut
 		gamemodes/sh_gamemode_control.nut
-		gamemodes/sh_gamemode_strikeout.gnut
-		gamemodes/sh_gamemode_turbo.gnut
 		gamemodes/sh_gamemode_survival_solos.nut
 		sh_mystery_legends.gnut
 		gamemodes/sh_gamemode_rocket_br.gnut
@@ -1035,7 +1075,11 @@
 		gamemodes/sh_gamemode_unhinged_match_modifiers.nut
 		gamemodes/sh_gamemode_variant_uh_holiday.gnut
 		gamemodes/sh_gamemode_variant_uh_beamstick.gnut
-		gamemodes/sh_gamemode_variant_uh_clockup.gnut
+		gamemodes/sh_snapback_showdown.gnut
+		gamemodes/sh_gamemode_variant_uh_snapback.gnut
+		gamemodes/sh_snapback_prematch_fighter_select.nut
+		gamemodes/sh_gamemode_variant_uh_halloween_s30.gnut
+		gamemodes/sh_gamemode_variant_uh_hopscotch.gnut
 	]
 	When: true
 	Scripts:
@@ -1049,6 +1093,7 @@
 		match_modifiers/sh_match_modifiers_director.gnut
 		match_modifiers/sh_match_modifiers_groups.gnut
 		match_modifiers/sh_match_modifiers_view.gnut
+		match_modifiers/modifiers/sh_match_modifier_haunt.nut
 		match_modifiers/modifiers/sh_match_modifier_combo.nut
 		match_modifiers/modifiers/sh_match_modifier_give_passives.nut
 		match_modifiers/modifiers/sh_match_modifier_give_equipment.nut
@@ -1075,6 +1120,7 @@
 	[
 		endorsements/sh_endorsements_delivery_grounded.gnut
 		endorsements/sh_endorsements_crafting.gnut
+		endorsements/sh_endorsements_delivery_round_based.gnut
 		endorsements/endorsements_common/sh_endorsements_common.gnut
 		endorsements/endorsements_common/sh_endorsement_pilot.nut
 		pilot/sh_pilot_passive_move_shield_regen.nut
@@ -1111,8 +1157,17 @@
 		endorsements/endorsements_common/sh_endorsement_orbital_support.nut
 		endorsements/endorsements_common/sh_endorsement_phase_pull.nut
 		endorsements/endorsements_common/sh_endorsement_extra_stave.nut
+		endorsements/sh_endorsements_progressive.gnut
+		endorsements/endorsements_common/sh_endorsement_progressive_hipfire.nut
+		endorsements/endorsements_common/sh_endorsement_progressive_vampirism.nut
+		endorsements/endorsements_common/sh_endorsement_progressive_shields.nut
+		endorsements/endorsements_common/sh_endorsement_progressive_mantle_boost.nut
+		endorsements/endorsements_common/sh_endorsement_progressive_slide.nut
+		endorsements/endorsements_common/sh_endorsement_progressive_crits.nut
 		endorsements/sh_beamstick_endorsements.gnut
-		endorsements/sh_clockup_endorsements.gnut
+		endorsements/endorsements_common/sh_endorsement_infinite_self_res.nut
+		pilot/sh_pilot_passive_explosive_damage.nut
+		pilot/sh_pilot_passive_melee_runspeed.nut
 	]
 	When: true
 	Scripts:
@@ -1120,7 +1175,6 @@
 		gamemodes/sh_gamemode_freedm.nut
 		gamemodes/sh_freedm_gun_game.nut
 		gamemodes/sh_freedm_tdm.nut
-		gamemodes/sh_freedm_treasure_hunt.nut
 	]
 	When: true
 	Scripts:
@@ -1217,6 +1271,10 @@
 	Scripts:
 	[
 		dev/sh_gabriel_hacker_tests.nut
+	]
+	When: DEV
+	Scripts:
+	[
 	]
 	When: true
 	Scripts:
